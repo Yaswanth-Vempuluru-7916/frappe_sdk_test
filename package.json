@@ -1,0 +1,18 @@
+{
+  "name": "frappe_sdk_test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/Yaswanth-Vempuluru-7916/frappe_sdk_test.git",
+  "author": "yaswanth-vempuluru <yaswanthvempuluru@outlook.com>",
+  "license": "MIT",
+"scripts": {
+  "start": "node dist/index.js",
+  "dev": "ts-node src/index.ts",
+  "build": "tsc"                      
+},
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
